@@ -38,4 +38,6 @@ And this gets crazier, when it comes to distraction-free wallpapers; according t
 scandal means a bad example (like teaching someone to steal, etc. or some sort of controversy) and I mean that distracting wallpapers have some revealing stuff which might cause 
 trouble.
 
-However, I decided that I would stop those laws to prevent movie bias and more controversy.
+However, I decided that I would stop those laws to prevent movie bias and more controversy. And as a result, the Aesthetic Laws are now gone; however, this note from NotebookLM remains to tell you the awful truth.
+
+Today, the Project Myriad Copyright laws which is a part of the Aesthetic Laws is the only law not annulled. That is because Project Myriad would be into lawsuits over alleged movie stills, or some sort of closed-source data. There is also another version of the Aesthetic Laws that allow any freedom to choose any fan art for wallpapers as long as if it has a license or not (that varies). Also, any color can be choose, but for some minimalism, neutral colors may be choosed.
