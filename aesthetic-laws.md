@@ -1,0 +1,41 @@
+# Exploring the former Project Myriad Aesthetic Laws
+
+## What are the Aesthetic Laws
+
+The Aesthetic Laws are some of the Project Myriad rules when it comes to finding a wallpaper for an operating system of the project (such as WhirlyOS). And yes, this was once an
+important rule to prevent distractions. However, they were annulled to prevent wallpaper debates and to ensure most developers focus on coding and deploying rather than debating
+on what wallpaper to choose.
+
+Here is a snippet from a note in NotebookLM (now called Gemini Notebook) about the whole Project Myriad ecosystem:
+
+```
+Notes for developing the sister projects:
+
+- The appearance themselves must be distraction free, which means it must not show
+ characters that might be distracting. (Check for proposed wallpapers in any of the sister projects.) Check also
+conversation history, or sources. The wallpaper must be moral enough to be used for the sister projects. Must
+not show 100% distracting characters (most distracting are outfits that show too much exposure or distracting
+looks). Distraction free wallpapers are enough to prevent scandal.
+
+- Some projects are sometimes inactive. Please be patient.
+
+- OpenMyriad alpha releases will first change the appearance of ReactOS,
+then will expand as ReactOS gets Windows 10 or 11 compatibility.
+
+- WhirlyOS is usually non distracting since it does not
+use properitary movie characters, but use fan made art.
+
+- Note: Characters might not be distracting. The appearance rule may only apply to most distracting characters,
+and their most distracting outfits or neckline styles. (Examples of non-distracting characters are those
+from less popular movies like “The Wild Robot”, or less distracting characters from popular movies or tv shows.)
+
+```
+
+Seems good isn't it? Well, I believe it not. As a result, I caused a controversy in my NotebookLM notebook, which is why I have to annul those laws. Of course I hate bias
+against movies (the less popular against the most popular) and I believe the laws are flawed so I decide to not force them.
+
+And this gets crazier, when it comes to distraction-free wallpapers; according to the notes, they are enough to "prevent scandal" which you would think it crazy. Of course
+scandal means a bad example (like teaching someone to steal, etc. or some sort of controversy) and I mean that distracting wallpapers have some revealing stuff which might cause 
+trouble.
+
+However, I decided that I would stop those laws to prevent movie bias and more controversy.
