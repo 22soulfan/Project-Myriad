@@ -1,6 +1,8 @@
-# Exploring the former Project Myriad Aesthetic Laws
+# Exploring Project Myriad Laws
 
-## What are the Aesthetic Laws
+## The Aesthetic-Copyright Laws
+
+### What are the Aesthetic and Copyright Laws
 
 The Aesthetic Laws are some of the Project Myriad rules when it comes to finding a wallpaper for an operating system of the project (such as WhirlyOS). And yes, this was once an
 important rule to prevent distractions. However, they were annulled to prevent wallpaper debates and to ensure most developers focus on coding and deploying rather than debating
@@ -41,3 +43,13 @@ trouble.
 However, I decided that I would stop those laws to prevent movie bias and more controversy. And as a result, the Aesthetic Laws are now gone; however, this note from NotebookLM remains to tell you the awful truth.
 
 Today, the Project Myriad Copyright laws which is a part of the Aesthetic Laws is the only law not annulled. That is because Project Myriad would be into lawsuits over alleged movie stills, or some sort of closed-source data. There is also another version of the Aesthetic Laws that allow any freedom to choose any fan art for wallpapers as long as if it has a license or not (that varies). Also, any color can be choose, but for some minimalism, neutral colors may be choosed.
+
+## The Artificial Intelligence Law
+
+So there is one law that is very important for those developing an operating system from Project Myriad (e.g. WhirlyOS) and it is restricting artificial intelligence for special purposes. 
+
+There has been some [controversies](https://en.wikipedia.org/wiki/Artificial_intelligence_controversies) due to artificial intelligence, and some cases of [AI-induced psychosis](https://en.wikipedia.org/wiki/AI-induced_psychosis), which is why I have to limit AI. However, in some cases:
+
+- Project Myriad operating systems such as WhirlyOS often forbid AI to ensure safety of those using it. But why? It is because AI might be used for cheating on class, or maybe asking for some bad example.
+
+- Project Myriad operating systems such as OpenMyriad permits AI, provided that it is designed for minimal AI surveillance, and that a chatbot has to be safely programmed to prevent AI-induced psychosis and cheating.
